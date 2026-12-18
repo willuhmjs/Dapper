@@ -5,13 +5,13 @@
 	"main": "dist/src/index.js",
 	"author": "Will Faircloth",
 	"dependencies": {
-		"@napi-rs/canvas": "^0.1.30",
-		"canvas-constructor": "^7.0.0",
-		"discord.js": "^14.5.0",
-		"dotenv": "^16.0.3",
-		"image-size": "^1.0.2",
-		"mongoose": "^6.13.5",
-		"pagination.djs": "^4.0.5"
+		"@napi-rs/canvas": "^1.2.1",
+		"canvas-constructor": "^7.0.2",
+		"discord.js": "^14.28.1",
+		"dotenv": "^18.0.10",
+		"image-size": "^2.3.0",
+		"mongoose": "^9.13.5",
+		"pagination.djs": "^4.0.18"
 	},
 	"scripts": {
 		"dev": "yarn build && yarn start",
@@ -23,14 +23,14 @@
 		"test": "jest"
 	},
 	"devDependencies": {
-		"@types/jest": "^29.2.1",
+		"@types/jest": "^30.0.0",
 		"@types/mongoose": "^5.11.97",
-		"@types/node": "^18.11.9",
-		"jest": "^29.2.2",
-		"nodemon": "^2.0.20",
-		"prettier": "^2.7.1",
-		"ts-jest": "^29.0.3",
-		"typescript": "^4.8.4"
+		"@types/node": "^26.6.12",
+		"jest": "^30.5.2",
+		"nodemon": "^3.1.14",
+		"prettier": "^3.10.3",
+		"ts-jest": "^29.4.15",
+		"typescript": "^7.0.2"
 	},
 	"repository": "https://github.com/willuhm-js/dapper",
 	"license": "Apache-2.0"
